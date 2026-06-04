@@ -61,7 +61,7 @@ as
     exception
     when others then
         raise notice 'Lỗi sảy ra: %',SQLERRM;
-        rollback ;
+        
     end;
     $$;
 call calculate_discount(19,null);
